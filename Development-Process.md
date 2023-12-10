@@ -18,3 +18,15 @@ Before each milestone, we'll prioritize features to implement and bugs to fix in
 - [ ] Code is documented
 - [ ] Help documentation is updated
 - [ ] Feature is OK’d by stakeholders
+
+## Triage
+Bugs and features will be assigned a milestone, and within a milestone, they will be assigned a priority. The priority dictates the order in which issues should be addressed. An ```important``` bug (something that we think is critical for the milestone) is to be addressed before the other bugs.
+
+To find out when a bug fix will be available in an update, then please check the milestone that is assigned to the issue.
+
+Please see [Issue Tracking](#) for a description of the different workflows we are using.
+
+## End Game
+The final week of the milestone is what we call the "end game" ([see running the endgame](#)). During this week we will wrap up any feature work, we will test using a test plan [Iteration Plans](#), and then we will fix the critical bugs for that milestone.
+
+During the endgame, we make a build available on the insiders channel ([see also](#)). We will monitor incoming issues from this release, fix any critical bugs that arise, and then produce a final stable release for the milestone and the stable channel.
