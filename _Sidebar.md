@@ -1,6 +1,6 @@
 #### Project Management
 * [Roadmap](https://github.com/RKKoranteng/db-guru/wiki/Roadmap)
-* {Development process](#)
+* [Development process](#)
 
 #### Contributing
 * [How to contribute](#)
