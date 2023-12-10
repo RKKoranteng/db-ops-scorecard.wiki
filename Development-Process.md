@@ -13,8 +13,8 @@ Before each milestone, we'll prioritize features to implement and bugs to fix in
 - [ ] Code is peer-reviewed
 - [ ] Code is checked in
 - [ ] Code is deployed to test environment
-Code/feature passes regression testing
-Code/feature passes smoke testing
-Code is documented
-Help documentation is updated
-Feature is OK’d by stakeholders
+- [ ] Code/feature passes regression testing
+- [ ] Code/feature passes smoke testing
+- [ ] Code is documented
+- [ ] Help documentation is updated
+- [ ] Feature is OK’d by stakeholders
