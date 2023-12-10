@@ -3,4 +3,4 @@
 
 #### Resources
 * [Platform Service Status](https://stats.uptimerobot.com/RqO0RIny8r)
-* [Documentation](#)
+* [Documentation](https://dbguru.rkkoranteng.com/docs/)
