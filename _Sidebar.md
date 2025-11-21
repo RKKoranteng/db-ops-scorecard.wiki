@@ -3,7 +3,7 @@
 * [Development process](https://github.com/RKKoranteng/db-guru/wiki/Development-Process)
 
 #### Development Standards
-* [Branch Strategy](Branch-Strategy]
+* [Branch Strategy](Branch-Strategy)
 
 #### Contributing
 * [How to contribute](#)
