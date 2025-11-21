@@ -1,6 +1,6 @@
 ### Welcome 
-Welcome to the DBGuru wiki!. These pages are designed mainly for individuals interested in tracking our advancements as we embark on the mission to create the premier database learning platform worldwide and/or contribute to the DBGuru project.
+Welcome to the Database Ops Scorecard (D.O.S) wiki!. These pages are primarily intended for those who wish to contribute to the project by submitting bug reports, suggesting new features, commenting on new ideas, or even by submitting pull requests.
 
 Please refer to the sidebar (on the right) for details on our Project Management and Documentation.
 
-If you are looking for more information on using DBGuru, please visit our [DBGuru learning platform](https://dbguru.rkkoranteng.com/) and connect with us on [LinkedIn](#)
+Try out [Database Ops Scorecard](https://dos.rkkoranteng.com/) and let me know what you think.
