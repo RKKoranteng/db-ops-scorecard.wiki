@@ -1,5 +1,3 @@
-# Development Standards & Philosophy
-
 This project is currently built and maintained by **Richard (RKKoranteng LLC)**.  
 These standards describe how I work on the Database Ops Scorecard and what you can expect from the codebase.
 
@@ -7,7 +5,13 @@ They’re here so that:
 - The project stays simple and maintainable.
 - Future contributors understand the intent behind the code and structure.
 
----
+[1. Overall Philosophy](1-overall-philosophy)
+[2. Branch & Git Workflow](2-branch--git-workflow)
+[3. Tech & Scope]
+[4. Code Style]
+[5. UX & Product Intent]
+[6. Documentation & Changes]
+[7. Future Contributions](7-future-contributions)
 
 ## 1. Overall Philosophy
 
