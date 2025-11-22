@@ -1,5 +1,5 @@
 #### Documentation
-* [Home Page](wiki)
+* [Home Page]()
 * [Roadmap](https://github.com/RKKoranteng/db-guru/wiki/Roadmap)
 * [Development process](https://github.com/RKKoranteng/db-guru/wiki/Development-Process)
 * [Development Standards](Development-Standards)
