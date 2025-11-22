@@ -2,8 +2,6 @@ This project is currently built and maintained by **Richard (RKKoranteng LLC)**.
 - The project stays simple and maintainable.
 - Future contributors understand the intent behind the code and structure.
 
----
-
 ## Table of Contents
 
 - [1. Overall Philosophy](#1-overall-philosophy)
@@ -14,7 +12,6 @@ This project is currently built and maintained by **Richard (RKKoranteng LLC)**.
 - [6. Documentation & Changes](#6-documentation--changes)
 - [7. Future Contributions](#7-future-contributions)
 
-
 ## 1. Overall Philosophy
 
 - Keep it **simple, static, and fast**.
@@ -23,8 +20,6 @@ This project is currently built and maintained by **Richard (RKKoranteng LLC)**.
 - This is a small product, not a framework playground.
 
 If a change makes the app feel heavier or more complex than it needs to be, I’ll probably say no.
-
----
 
 ## 2. Branch & Git Workflow
 
@@ -43,8 +38,6 @@ Releases are tagged from `main`:
 
 The project CHANGELOG and release naming adhere to [Calendar Versioning](https://calver.org/).
 
----
-
 ## 3. Tech & Scope
 
 - **HTML/CSS/Vanilla JavaScript only**
@@ -53,8 +46,6 @@ The project CHANGELOG and release naming adhere to [Calendar Versioning](https:/
 - No runtime backend – it should run as static files on any static host (GitHub Page).
 
 If a feature requires a backend or a heavy framework, it's likely out of scope for this project.
-
----
 
 ## 4. Code Style
 
@@ -81,8 +72,6 @@ If a feature requires a backend or a heavy framework, it's likely out of scope f
 - Minimum global state (only what’s necessary for scoring and UI).
 - No external libraries or dependencies.
 
----
-
 ## 5. UX & Product Intent
 
 The app is meant to:
@@ -96,8 +85,6 @@ So:
 - Keep the UI clean and distraction-free.
 - Avoid extra flows that pull users away from that core path.
 - Don't add tracking, analytics, or intrusive prompts.
-
----
 
 ## 6. Documentation & Changes
 
@@ -120,8 +107,6 @@ If you **submit a feature/enhancement** request, I'll expect a short explanation
 - `User Story`
 - `Acceptance Criteria`
 
----
-
 ## 7. Future Contributions
 
 Even though this is currently a solo project, I’m open to:
@@ -131,8 +116,4 @@ Even though this is currently a solo project, I’m open to:
 - Small UX tweaks
 - Low-risk code improvements that match this style
 
-Larger features or architecture changes should be discussed in an issue first.
-
----
-
-In short: simple, readable, static, and focused on one job—helping teams quickly understand the reliability health of their database operations.
+Larger features or architecture changes should be discussed in an issue first. In short: simple, readable, static, and focused on one job—helping teams quickly understand the reliability health of their database operations.
