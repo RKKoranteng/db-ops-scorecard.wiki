@@ -1,12 +1,12 @@
 #### Documentation
 * [Home Page](https://github.com/RKKoranteng/db-ops-scorecard/wiki)
-* [Roadmap](https://github.com/RKKoranteng/db-guru/wiki/Roadmap)
-* [Development process](https://github.com/RKKoranteng/db-guru/wiki/Development-Process)
 * [Development Standards](Development-Standards)
+* [Project Management](https://github.com/RKKoranteng/db-guru/wiki/Development-Process)
 * [How to contribute](#)
   * [Submitting bug reports](#)
   * [Find errors in course content](#)
   * [Build platform tools and extensions](#)
+* [Roadmap](Roadmap)
 
 #### Resources
 * [Platform service status](https://stats.uptimerobot.com/RqO0RIny8r)
