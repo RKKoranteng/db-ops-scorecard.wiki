@@ -1,13 +1,14 @@
-#### Documentation
-* [Overview](project-documentation#overview)
 * [Home Page](https://github.com/RKKoranteng/db-ops-scorecard/wiki)
-* [Development Standards](Development-Standards)
-* [Project Management](https://github.com/RKKoranteng/db-guru/wiki/Development-Process)
-* [How to contribute](#)
-  * [Submitting bug reports](#)
-  * [Find errors in course content](#)
-  * [Build platform tools and extensions](#)
-* [Roadmap](Roadmap)
+
+#### Project Documentation
+* [Overview](Project-Documentation#Overview)
+* [What This Tool Does](Project-Documentation#What-This-Tool-Does)
+* [Intended Use](Project-Documentation#Intended-Use)
+* [Contributing](Project-Documentation#Contributing)
+* [Project Scope & Design Intent](Project-Documentation#Project-Scope--Design-Intent)
+* [Ownership & Licensing](Project-Documentation#Ownership--Licensing)
+* [Support & Contact](Project-Documentation#Support--Contact)
+* [Versioning](Project-Documentation#Versioning)
 
 #### Resources
 * [Platform service status](https://stats.uptimerobot.com/RqO0RIny8r)
