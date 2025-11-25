@@ -1,7 +1,7 @@
 * [Overview](#Overview)
 * [What This Tool Does](#What-This-Tool-Does)
 * [Intended Use](#Intended-Use)
-* [Contributing}(#Contributing)
+* [Contributing](#Contributing)
 * [Project Scope & Design Intent](#Project-Scope-Design-Intent)
 * [Ownership & Licensing](#Ownership-Licensing)
 * [Support & Contact](#Support-Contact)
