@@ -53,3 +53,24 @@ Out of scope includes:
 * Heavy frameworks or toolchains
 
 The core intent is clarity, speed, and reliability visibility.
+
+## Ownership & Licensing
+Database Ops Scorecard is a proprietary platform owned and maintained by [RKKoranteng LLC](https://rkkoranteng.com). The source is visible for transparency and feedback purposes only. No rights are granted to reuse, redistribute, or commercially deploy this platform without explicit permission. 
+
+[See copy of License](https://rkkoranteng.com/license/apache-2-0)
+
+## Support & Contact
+For licensing inquiries, support, or professional reliability assessments:
+
+* 📧 [richard@rkkoranteng.com](mailto:richard@rkkoranteng.com)
+* 📞 [Schedule a Call](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ2BMW_ebBrDPEnl5n3oiZziXvGFj0LRBzxEQZTsjCmE_M-OWgymxc6LqCIRmCe96LgKfmeK87OT)
+* 🌐 [https://rkkoranteng.com](https://rkkoranteng.com)
+
+## Versioning
+Releases are tagged using the format:
+
+YYYY.MM-release#
+Example: 2025.11-r1
+
+* Release notes describe all meaningful changes and improvements.
+* The project CHANGELOG and release naming adhere to [Calendar Versioning](https://calver.org/).
