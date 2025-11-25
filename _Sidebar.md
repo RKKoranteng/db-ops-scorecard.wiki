@@ -21,4 +21,4 @@
 - [Code Style](Development-Standards#code-style)
 - [UX & Product Intent](Development-Standards#ux--product-intent)
 - [Documentation & Changes](Development-Standards#documentation--changes)
-- [Contributions](Development-Standards#contributions)
+- [Contributing](Development-Standards#Contributing)
