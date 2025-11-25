@@ -1,4 +1,4 @@
-This document outlines how the [Database Ops Scorecard (D.O.S)](https://dos.rkkoranteng.com/) project is developed and maintained. It is intended to clarify expectations, preserve code quality, and communicate the guiding principles behind how this platform evolves.
+This document outlines how the **Database Ops Scorecard (D.O.S)** project is developed and maintained. It is intended to clarify expectations, preserve code quality, and communicate the guiding principles behind how this platform evolves.
 
 - [Purpose of These Standards](#Purpose-of-These-Standards)
 - [Development Philosophy](#Development-Philosophy)
@@ -21,9 +21,9 @@ They are not meant to introduce bureaucracy, but to keep the project clean, focu
 ## Development Philosophy
 
 - Keep it **simple, static, and fast**.
-- Prefer clarity over cleverness.
-- Everything should be easy to read and reason about, even months later.
-- This is a small product, not a framework playground.
+- Prefer **clarity over cleverness.**
+- Everything should be **easy to read and reason about**, even months later.
+- **This is a small product**, not a framework playground.
 
 If a change makes the project heavier, harder to understand, or deviates from its core purpose, it is likely out of scope.
 
@@ -46,7 +46,7 @@ The project CHANGELOG and release naming adhere to [Calendar Versioning](https:/
 
 ## Tech & Scope
 
-- **HTML/CSS/Vanilla JavaScript only**
+- HTML/CSS/Vanilla JavaScript only
 - No frameworks (React, Vue, etc.)
 - No build tools (Webpack, Vite, etc.)
 - No runtime backend – it should run as static files on any static host (GitHub Page).
