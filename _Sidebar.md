@@ -10,6 +10,16 @@
 * [Support & Contact](Project-Documentation#Support--Contact)
 * [Versioning](Project-Documentation#Versioning)
 
+#### Development Standards
+- [Purpose of These Standards](Development-Standards#Purpose-of-These-Standards)
+- [Development Philosophy](Development-Standards#Development-Philosophy)
+- [Branching & Workflow](Development-Standards#Branching--Workflow)
+- [Tech & Scope](Development-Standards#tech--scope)
+- [Code Style](Development-Standards#code-style)
+- [UX & Product Intent](Development-Standards#ux--product-intent)
+- [Documentation & Changes](Development-Standards#documentation--changes)
+- [Contributions](Development-Standards#contributions)
+
 #### Resources
 * [FAQs](Frequently-Asked-Questions)
 * [Service Health](https://stats.uptimerobot.com/RqO0RIny8r)
