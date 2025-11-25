@@ -12,5 +12,5 @@
 
 #### Resources
 * [FAQs](Frequently-Asked-Questions)
-* [Platform service status](https://stats.uptimerobot.com/RqO0RIny8r)
+* [Service Health](https://stats.uptimerobot.com/RqO0RIny8r)
 * [Documentation](https://dbguru.rkkoranteng.com/docs/)
