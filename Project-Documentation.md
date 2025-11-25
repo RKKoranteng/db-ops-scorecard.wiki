@@ -1,3 +1,12 @@
+* [Overview](#Overview)
+* [What This Tool Does](#What-This-Tool-Does)
+* [Intended Use](#Intended-Use)
+* [Contributing}(#Contributing)
+* [Project Scope & Design Intent](#Project-Scope-Design-Intent)
+* [Ownership & Licensing](#Ownership-Licensing)
+* [Support & Contact](#Support-Contact)
+* [Versioning](#Versioning)
+
 ## Overview
 [Database Ops Scorecard (D.O.S)](https://dos.rkkoranteng.com/) is a lightweight browser-based tool that provides a fast, practical snapshot of your database reliability health. It helps database teams and technical leaders quickly understand how resilient their database operations are across key operational pillars, without the need for complex setup, logins, or data collection. This project is currently developed and maintained solely by [RKKoranteng LLC.](https://rkkoranteng.com)
 
@@ -31,7 +40,7 @@ It serves as:
 * A baseline for improvement planning
 * A conversation starter for deeper reliability reviews
 
-## Contribution
+## Contributing
 This project is currently a solo-maintained codebase. External contributions are limited to the following:
 * ✅ [Report bugs](https://github.com/RKKoranteng/db-ops-scorecard/issues/new/choose)
 * ✅ [Submit feature request](https://github.com/RKKoranteng/db-ops-scorecard/issues/new/choose)
