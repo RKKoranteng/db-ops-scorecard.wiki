@@ -7,7 +7,7 @@ This document outlines how the **Database Ops Scorecard (D.O.S)** project is dev
 - [Code Style](#code-style)
 - [UX & Product Intent](#ux--product-intent)
 - [Documentation & Changes](#documentation--changes)
-- [Contributions](#contributions)
+- [Contributing](#contributing)
 
 ## Purpose of These Standards
 These standards exist to:
@@ -125,3 +125,7 @@ If you **submit a feature/enhancement** request, I'll expect a short explanation
 - `Title`
 - `User Story`
 - `Acceptance Criteria`
+
+If you **report documenation typo/issue**, I'll expect a short explanation of:
+- `Title`
+- `Current Documentation Issue` and URL/page(s) impacted
