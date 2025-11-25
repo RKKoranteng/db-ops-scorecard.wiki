@@ -31,10 +31,25 @@ It serves as:
 * A baseline for improvement planning
 * A conversation starter for deeper reliability reviews
 
-## Contribution Policy
+## Contribution
 This project is currently a solo-maintained codebase. External contributions are limited to the following:
-✅ [Report bugs](https://github.com/RKKoranteng/db-ops-scorecard/issues/new/choose)
-✅ [Submit feature request](https://github.com/RKKoranteng/db-ops-scorecard/issues/new/choose)
-✅ [Report typos in docs](https://rkkoranteng.com/Contact.html)
+* ✅ [Report bugs](https://github.com/RKKoranteng/db-ops-scorecard/issues/new/choose)
+* ✅ [Submit feature request](https://github.com/RKKoranteng/db-ops-scorecard/issues/new/choose)
+* ✅ [Report typos in docs](https://github.com/RKKoranteng/db-ops-scorecard/issues/new/choose)
 
 Code contributions and architectural changes are not currently accepted unless explicitly approved by the maintainer.
+
+## Project Scope & Design Intent
+This project intentionally remains:
+* Static
+* Lightweight
+* Dependency-free
+* Browser-based only
+
+Out of scope includes:
+* Backend integrations
+* API-driven features
+* User accounts or authentication
+* Heavy frameworks or toolchains
+
+The core intent is clarity, speed, and reliability visibility.
