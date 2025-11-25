@@ -1,4 +1,7 @@
+#### Resources
 * [Home Page](https://github.com/RKKoranteng/db-ops-scorecard/wiki)
+* [FAQs](Frequently-Asked-Questions)
+* [Service Health](https://stats.uptimerobot.com/RqO0RIny8r)
 
 #### Project Documentation
 * [Overview](Project-Documentation#Overview)
@@ -19,8 +22,3 @@
 - [UX & Product Intent](Development-Standards#ux--product-intent)
 - [Documentation & Changes](Development-Standards#documentation--changes)
 - [Contributions](Development-Standards#contributions)
-
-#### Resources
-* [FAQs](Frequently-Asked-Questions)
-* [Service Health](https://stats.uptimerobot.com/RqO0RIny8r)
-* [Documentation](https://dbguru.rkkoranteng.com/docs/)
