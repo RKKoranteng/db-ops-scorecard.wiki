@@ -30,3 +30,11 @@ It serves as:
 * A self-assessment tool
 * A baseline for improvement planning
 * A conversation starter for deeper reliability reviews
+
+## Contribution Policy
+This project is currently a solo-maintained codebase. External contributions are limited to the following:
+✅ [Report bugs](https://github.com/RKKoranteng/db-ops-scorecard/issues/new/choose)
+✅ [Submit feature request](https://github.com/RKKoranteng/db-ops-scorecard/issues/new/choose)
+✅ [Report typos in docs](https://rkkoranteng.com/Contact.html)
+
+Code contributions and architectural changes are not currently accepted unless explicitly approved by the maintainer.
