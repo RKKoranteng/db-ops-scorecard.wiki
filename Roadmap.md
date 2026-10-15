@@ -57,9 +57,9 @@ Grow the scorecards beyond a single score into a clear, practical improvement pl
 
 ## Community
 
-- [ ] Accept question ideas through GitHub issues
+- [ ] Accept question ideas through [GitHub issues](https://github.com/RKKoranteng/db-ops-scorecard/issues/new/choose)
 - [ ] Publish release notes for each update
 
 ---
 
-*Want help turning your score into a plan? [Book an intro call](https://rkkoranteng.com).*
+*Want help turning your score into a plan? [Book an intro call](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ2BMW_ebBrDPEnl5n3oiZziXvGFj0LRBzxEQZTsjCmE_M-OWgymxc6LqCIRmCe96LgKfmeK87OT).*
