@@ -42,7 +42,7 @@ Grow the scorecards beyond a single score into a clear, practical improvement pl
 - [ ] Save progress in the browser so you can finish later (still nothing leaves your device)
 - [ ] Improve mobile layout
 - [ ] Meet accessibility basics: keyboard navigation, screen readers, color contrast
-- [ ] Dark mode
+- [x] Dark mode
 
 ## Privacy & Trust
 
@@ -57,9 +57,5 @@ Grow the scorecards beyond a single score into a clear, practical improvement pl
 
 ## Community
 
-- [ ] Accept question ideas through [GitHub issues](https://github.com/RKKoranteng/db-ops-scorecard/issues/new/choose)
-- [ ] Publish release notes for each update
-
----
-
-*Want help turning your score into a plan? [Book an intro call](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ2BMW_ebBrDPEnl5n3oiZziXvGFj0LRBzxEQZTsjCmE_M-OWgymxc6LqCIRmCe96LgKfmeK87OT).*
+- [x] Accept question ideas through [GitHub issues](https://github.com/RKKoranteng/db-ops-scorecard/issues/new/choose)
+- [x] Publish release notes for each update
