@@ -1,6 +1,8 @@
 # Database Ops Scorecard Roadmap 2026
 
-This roadmap looks out about 12 months and lists the topics I plan to work on. It's a plan, not a promise. Items may move, change, or drop off based on feedback and what I learn along the way. Have an idea? [Open an issue](../issues).
+This roadmap looks out about 12 months and lists the topics I plan to work on. It's a plan, not a promise. Items may move, change, or drop off based on feedback and what I learn along the way. 
+
+Have an idea? [Open an issue](../issues).
 
 ## Legend
 
