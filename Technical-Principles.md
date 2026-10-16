@@ -1,5 +1,3 @@
-## Technical Principles
-
 When a change conflicts with these principles, the principles win.
 
 **No backend.** The site is static HTML, CSS, and JavaScript served from GitHub Pages. Do not introduce anything that needs a server, a database, an API, user accounts, or a build service.
