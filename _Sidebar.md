@@ -1,6 +1,3 @@
-### Overview
-* [Project Principles](AGENT)
-
 ### Project Management
 * [Roadmap](Roadmap)
 * [Iteration Plan](Iteration-Plans)
