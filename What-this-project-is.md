@@ -1,8 +1,10 @@
-# Working on Database Ops Scorecard
+### Working on Database Ops Scorecard
 
-This file explains why the project is built the way it is. When a change conflicts with these principles, the principles win.
+This page explains why the project is built the way it is. When a change conflicts with these principles, the principles win.
 
 How-to guidance (setup, previewing, screenshots, commits, and pull requests) lives only in [CONTRIBUTING.md](CONTRIBUTING.md). Don't repeat it here; point to it instead.
+
+### What this project is
 
 [Database Ops Scorecard](https://scorecard.rkkoranteng.com/) is a set of rapid database self-assessments, each on its own tab and scored separately:
 
