@@ -6,3 +6,4 @@
 
 ### Contributing
 * [How to Contribute](How-to-Contribute)
+* [Submitting Bugs and Suggestions](Submitting-Bugs-and-Suggestions)
