@@ -2,3 +2,4 @@
 * [Roadmap](Roadmap)
 * [Iteration Plan](Iteration-Plans)
 * [Development Process](Development-Process)
+* [Release Process](Release-Process)
