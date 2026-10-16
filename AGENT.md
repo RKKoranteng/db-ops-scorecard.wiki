@@ -2,7 +2,7 @@
 
 This page explains why the project is built the way it is. When a change conflicts with these principles, the principles win.
 
-How-to guidance (setup, previewing, screenshots, commits, and pull requests) lives only in [CONTRIBUTING.md](CONTRIBUTING.md). Don't repeat it here; point to it instead.
+Refer to [How to Contribute](How-to-Contribute) for How-to guidance (setup, previewing, screenshots, commits, and pull requests)
 
 ### What this project is
 
