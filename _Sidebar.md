@@ -1,5 +1,6 @@
 ### Overview
-* [What this project is](What-this-project-is)
+* [What's this Project](What-this-project-is)
+* [Technical Principles](Technical-Principles)
 
 ### Project Management
 * [Roadmap](Roadmap)
