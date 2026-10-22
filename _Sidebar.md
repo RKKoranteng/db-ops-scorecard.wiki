@@ -1,6 +1,5 @@
 ### Project Management
-* [Roadmap](Roadmap)
-* [Iteration Plan](Iteration-Plans)
+* [Roadmap](https://github.com/users/RKKoranteng/projects/24)
 * [Development Process](Development-Process)
 * [Release Process](Release-Process)
 
